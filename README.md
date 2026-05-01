@@ -31,10 +31,10 @@ BattleGame/
 - Java Development Kit (JDK) 11 or higher.
 **Installation & Execution**
 
-  1. Clone the repository: git clone [https://github.com/vibrant-impact/java-battle-sim.git](https://github.com/vibrant-impact/java-battle-sim.git)
-  2. Navigate to the source directory: `cd java-battle-sim/src`
-  3. Compile the project: `javac Battle.java`
-  4. Run the game: `java Battle`
+1. Clone the repository: git clone [https://github.com/vibrant-impact/java-battle-sim.git](https://github.com/vibrant-impact/java-battle-sim.git)
+2. Navigate to the source directory: `cd java-battle-sim/src`
+3. Compile the project: `javac Battle.java`
+4. Run the game: `java Battle`
 
 ## 📜 Coding Standards
 - **Naming Conventions:** Strictly adheres to camelCase for all variables and method names to ensure consistency across the codebase.
